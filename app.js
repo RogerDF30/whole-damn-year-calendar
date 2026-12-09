@@ -252,8 +252,8 @@
 
   /* ---------- size picker ---------- */
   const SIZES = {
-    m: { name: 'Medium · 3 × 2 ft', tag: 'For smaller walls.', price: '₹500', mrp: '₹800', w: '3 ft', h: '2 ft' },
-    l: { name: 'Large · 4 × 3 ft', tag: 'The statement piece.', price: '₹600', mrp: '₹1,000', w: '4 ft', h: '3 ft' },
+    m: { name: 'Medium · 3 × 2 ft', tag: 'For smaller walls.', price: '₹700', mrp: '₹800', w: '3 ft', h: '2 ft' },
+    l: { name: 'Large · 4 × 3 ft', tag: 'The statement piece.', price: '₹900', mrp: '₹1,000', w: '4 ft', h: '3 ft' },
   };
   $$('.toggle button').forEach(b => b.addEventListener('click', () => {
     const k = b.dataset.size, s = SIZES[k];
